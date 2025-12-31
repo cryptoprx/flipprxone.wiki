@@ -134,4 +134,3 @@ Join our growing community:
 FLIPPRX ONE is open source under the MIT License.
 
 © 2025 FLIPPRX ONE. CROAKWORKS. All rights reserved.
-
