@@ -8,7 +8,7 @@ Welcome to FLIPPRX ONE! This guide will help you set up your wallet and start us
 
 ### Step 1: Access the Wallet
 
-Visit **[one.flipprx.xyz](https://one.flipprx.xyz)** in your web browser.
+Visit **[flipprx.one](https://flipprx.one)** in your web browser.
 
 **Supported Browsers:**
 - ✅ Chrome/Chromium (Recommended)
@@ -287,6 +287,87 @@ If you hold authorized FLIPPRX NFTs:
 5. Messages stored on XRPL testnet
 
 [Learn more about MIMO →](MIMO)
+
+---
+
+## 📦 Pack Marketplace
+
+**Buy and Reveal NFT Packs**
+
+1. Go to **"Packs"** tab
+2. Browse available NFT packs
+3. Select a pack to purchase
+4. Pay with FLIPPRX tokens
+5. Click **"Reveal"** to open your pack
+6. Receive random NFTs from the pack! 🎁
+
+**Pack Features:**
+- Multiple rarity tiers
+- Guaranteed minimum value
+- On-chain verification
+- Instant reveal
+- Tradeable unopened packs
+
+[Learn more about Packs →](Pack-Marketplace)
+
+---
+
+## 🔗 DApp Connections
+
+**Connect to XRPL dApps with WalletConnect**
+
+1. Go to **"DApps"** tab
+2. Click **"Connect to DApp"**
+3. Scan QR code or paste WalletConnect URI
+4. Review connection request
+5. Approve connection
+6. Sign transactions securely from dApps
+
+**Supported:**
+- WalletConnect v2 protocol
+- Multiple simultaneous connections
+- Session management
+- Secure transaction signing
+
+[Learn more about DApp Integration →](DApp-Integration)
+
+---
+
+## 💳 Payment Requests
+
+**Generate Payment QR Codes**
+
+1. Go to **"Receive"** tab
+2. Click **"Create Payment Request"**
+3. Enter amount and currency
+4. Add optional memo/note
+5. Generate QR code
+6. Share with payer
+7. Receive payment instantly! ⚡
+
+**Use Cases:**
+- Accept payments in person
+- Invoice customers
+- Request specific amounts
+- Include payment memos
+
+---
+
+## ♻️ NFT Recycling
+
+**Burn NFTs for Rewards**
+
+1. Go to **"Recycle"** tab
+2. Select NFTs to recycle
+3. View potential rewards
+4. Confirm burn transaction
+5. Receive FLIPPRX tokens! 💰
+
+**Benefits:**
+- Convert unwanted NFTs to tokens
+- Clean up your collection
+- Support token economics
+- Instant rewards
 
 ---
 

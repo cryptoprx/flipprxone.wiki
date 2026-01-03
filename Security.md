@@ -124,6 +124,50 @@ All cryptographic operations use the Web Crypto API:
 
 ---
 
+## 🌐 Multi-Chain Security
+
+### Unified Seed Architecture
+
+**One Seed, Multiple Chains**
+
+FLIPPRX ONE uses deterministic key derivation to create wallets across multiple blockchains from a single seed phrase:
+
+- **XRPL Wallet** - Native XRPL key generation
+- **Supra Wallet** - Derived via BIP39 mnemonic from XRPL seed
+- **Coreum Wallet** - Derived via BIP39 mnemonic from XRPL seed
+
+**Security Benefits:**
+- Single backup protects all chains
+- Deterministic derivation (same seed = same wallets)
+- No additional seed phrases to manage
+- Consistent security across all chains
+
+### Chain-Specific Encryption
+
+**Each chain wallet is encrypted separately:**
+- XRPL: AES-256-GCM with SnapTap dual-key
+- Supra: AES-256 with password/SnapTap
+- Coreum: AES-256 with password/SnapTap
+
+**Isolation:**
+- Compromising one chain doesn't expose others
+- Independent authentication per chain
+- Separate transaction signing
+
+### Cross-Chain Transaction Security
+
+**Each blockchain maintains its own security:**
+- XRPL: Ed25519/secp256k1 signatures
+- Supra: Ed25519 signatures
+- Coreum: Secp256k1 signatures
+
+**Verification:**
+- All transactions signed locally
+- No cross-chain key sharing
+- Independent network validation
+
+---
+
 ## 🔒 Self-Custodial Architecture
 
 ### Zero Backend
@@ -180,6 +224,8 @@ Strict CSP headers prevent:
 - XRPL mainnet nodes
 - XRPL testnet nodes
 - Official XRPL explorers
+- Supra Network RPC endpoints
+- Coreum Network RPC endpoints
 - Verified API endpoints
 
 ### Rate Limiting
@@ -262,7 +308,7 @@ Strict CSP headers prevent:
 - Too-good-to-be-true offers
 
 **Always verify:**
-- URL is correct: one.flipprx.xyz
+- URL is correct: flipprx.one
 - HTTPS connection
 - Official social media links
 
@@ -310,6 +356,8 @@ Strict CSP headers prevent:
 - ✅ Internal security review completed
 - ✅ Peer code review
 - ✅ Penetration testing
+- ✅ Production deployment security hardening
+- ✅ Multi-chain integration security review
 - 🔄 Third-party audit (planned)
 
 ### Continuous Monitoring

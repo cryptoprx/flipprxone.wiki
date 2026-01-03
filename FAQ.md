@@ -18,7 +18,7 @@ Yes! FLIPPRX ONE is completely free to use. You only pay:
 
 ### Do I need to download anything?
 
-No. FLIPPRX ONE runs entirely in your web browser at [one.flipprx.xyz](https://one.flipprx.xyz). No downloads or installations required.
+No. FLIPPRX ONE runs entirely in your web browser at [flipprx.one](https://flipprx.one). No downloads or installations required.
 
 ### Which browsers are supported?
 
@@ -75,7 +75,7 @@ No! We don't collect:
 
 ### How do I create a wallet?
 
-1. Visit [one.flipprx.xyz](https://one.flipprx.xyz)
+1. Visit [flipprx.one](https://flipprx.one)
 2. Click "Create New Wallet"
 3. Choose SnapTap or Password authentication
 4. Write down your seed phrase
@@ -272,6 +272,118 @@ Yes! Messages are encrypted end-to-end. Only you and your recipient can read the
 Messages on XRPL are permanent, but you can enable self-destructing messages for future conversations.
 
 [MIMO guide →](MIMO)
+
+---
+
+## 📦 Pack Marketplace Questions
+
+### What is the Pack Marketplace?
+
+The Pack Marketplace allows you to purchase NFT packs with FLIPPRX tokens and reveal them to receive random NFTs from different rarity tiers.
+
+### How do I buy a pack?
+
+1. Go to "Packs" tab
+2. Browse available packs
+3. Select a pack to purchase
+4. Pay with FLIPPRX tokens
+5. Pack appears in your inventory
+
+### How do I reveal a pack?
+
+1. Go to your pack inventory
+2. Select an unopened pack
+3. Click "Reveal"
+4. Watch the reveal animation
+5. Receive your NFTs!
+
+### Can I trade unopened packs?
+
+Yes! Unopened packs are NFTs themselves and can be traded on the XRPL like any other NFT.
+
+### What are the rarity tiers?
+
+Packs contain NFTs of various rarities:
+- Common
+- Uncommon
+- Rare
+- Epic
+- Legendary
+
+Each pack guarantees a minimum value and rarity distribution.
+
+[Pack Marketplace guide →](Pack-Marketplace)
+
+---
+
+## 🔗 DApp Integration Questions
+
+### What is DApp integration?
+
+FLIPPRX ONE supports WalletConnect v2, allowing you to connect to XRPL decentralized applications (dApps) and sign transactions securely.
+
+### How do I connect to a dApp?
+
+1. Go to "DApps" tab
+2. Click "Connect to DApp"
+3. Scan QR code or paste WalletConnect URI
+4. Review connection request
+5. Approve connection
+
+### Is DApp connection secure?
+
+Yes! All transactions require your explicit approval and are signed locally on your device. dApps never have access to your private keys.
+
+### Can I disconnect from a dApp?
+
+Yes! You can view and disconnect from active dApp sessions at any time in the DApps tab.
+
+[DApp Integration guide →](DApp-Integration)
+
+---
+
+## 💳 Payment Request Questions
+
+### What are payment requests?
+
+Payment requests allow you to generate QR codes for specific payment amounts, making it easy to receive payments in person or via invoice.
+
+### How do I create a payment request?
+
+1. Go to "Receive" tab
+2. Click "Create Payment Request"
+3. Enter amount and currency
+4. Add optional memo
+5. Generate QR code
+6. Share with payer
+
+### Can I include a memo?
+
+Yes! You can add a memo/note to payment requests to identify the purpose of the payment.
+
+---
+
+## ♻️ NFT Recycling Questions
+
+### What is NFT recycling?
+
+NFT recycling allows you to burn (destroy) unwanted NFTs in exchange for FLIPPRX tokens.
+
+### How do I recycle NFTs?
+
+1. Go to "Recycle" tab
+2. Select NFTs to recycle
+3. View potential rewards
+4. Confirm burn transaction
+5. Receive FLIPPRX tokens
+
+### Is recycling permanent?
+
+Yes! Once an NFT is burned, it cannot be recovered. Make sure you want to recycle before confirming.
+
+### How are rewards calculated?
+
+Rewards are based on the NFT's rarity, collection, and current market conditions.
 
 ---
 

@@ -28,6 +28,11 @@ FLIPPRX ONE is an advanced wallet that combines:
 - 🔄 **LP Trading** - Exclusive DeFi features
 - 💬 **MIMO Messenger** - Encrypted on-chain messaging
 - 🎨 **NFT Gallery** - Complete NFT management
+- 📦 **Pack Marketplace** - Buy and reveal NFT packs
+- 🔗 **DApp Connector** - WalletConnect integration
+- 💳 **Payment Requests** - Generate payment QR codes
+- 🏪 **Domain Depot** - On-chain domain registration
+- ♻️ **NFT Recycling** - Burn NFTs for rewards
 
 ---
 
@@ -56,6 +61,18 @@ FLIPPRX ONE is an advanced wallet that combines:
   - JNT/FLIPPRX Pool
   - MFLIP/FLIPPRX Pool
 
+- **Pack Marketplace**
+  - Buy NFT packs with FLIPPRX tokens
+  - Reveal packs to get random NFTs
+  - Admin tools for pack creation
+  - On-chain pack verification
+
+- **DApp Integration**
+  - WalletConnect v2 support
+  - Connect to XRPL dApps
+  - Secure transaction signing
+  - Session management
+
 ---
 
 ## 🌟 Getting Started
@@ -82,6 +99,9 @@ Import your wallet using:
 - **[Sending Transactions](Transactions)** - Send XRP and tokens
 - **[NFT Management](NFT-Gallery)** - Manage your NFTs
 - **[Using Changelly](Exchange)** - Buy/sell crypto
+- **[Pack Marketplace Guide](Pack-Marketplace)** - Buy and reveal NFT packs
+- **[DApp Connections](DApp-Integration)** - Connect to dApps
+- **[Payment Requests](Payment-Requests)** - Create payment QR codes
 
 ### For Developers
 - **[Technical Architecture](Architecture)** - System design
@@ -93,12 +113,14 @@ Import your wallet using:
 - **[Multi-Chain Setup](Multi-Chain)** - Activate Supra/Coreum
 - **[MIMO Messenger](MIMO)** - Encrypted messaging
 - **[Domain Depot](Domains)** - On-chain domains
+- **[NFT Recycling](NFT-Recycling)** - Burn NFTs for rewards
+- **[Wallet Signature Verification](Wallet-Signatures)** - Prove wallet ownership
 
 ---
 
 ## 🔗 Important Links
 
-- 🌐 **Live Wallet**: [one.flipprx.xyz](https://one.flipprx.xyz)
+- 🌐 **Live Wallet**: [flipprx.one](https://flipprx.one)
 - 📱 **GitHub Repository**: [cryptoprx/flipprxone](https://github.com/cryptoprx/flipprxone)
 - 🐦 **Twitter**: [@_flipprx_](https://twitter.com/_flipprx_)
 - 💬 **Telegram**: [t.me/flipprx](https://t.me/flipprx)
