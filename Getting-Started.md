@@ -1,455 +1,68 @@
-# Getting Started with FLIPPRX ONE
+﻿# Getting Started with fONE Wallet (FLIPPRX ONE)
 
-Welcome to FLIPPRX ONE! This guide will help you set up your wallet and start using it in minutes.
-
----
-
-## 🚀 Quick Start
-
-### Step 1: Access the Wallet
-
-Visit **[flipprx.one](https://flipprx.one)** in your web browser.
-
-**Supported Browsers:**
-- ✅ Chrome/Chromium (Recommended)
-- ✅ Firefox
-- ✅ Safari
-- ✅ Edge
-- ✅ Mobile browsers (iOS/Android)
+Setting up your non-custodial, 7-chain wallet takes less than 60 seconds â€” or you can explore immediately using **Live Demo Mode**.
 
 ---
 
-## 🆕 Creating a New Wallet
+## Step 1: Open fONE Wallet
 
-### Option 1: SnapTap WebAuth (Recommended)
+Visit **[flipprx.one](https://flipprx.one)** on any modern desktop, tablet, or mobile browser â€” no account registration or email required.
 
-**Most Secure Method**
-
-1. Click **"Create New Wallet"**
-2. Choose **"SnapTap WebAuth"**
-3. Enter a wallet name
-4. Choose authentication method:
-   - **WebAuth/Biometric** - Face ID, Touch ID, Windows Hello
-   - **NFC** - NFC tag (if available)
-5. Follow the authentication prompt
-6. **IMPORTANT**: Write down your seed phrase
-7. Verify your seed phrase
-8. Wallet created! 🎉
-
-**Benefits:**
-- 🔐 Dual-key encryption
-- 📱 Biometric authentication
-- 🛡️ Phishing resistant
-- ⚡ Fast and secure
-
-### Option 2: Password Protection
-
-**Traditional Method**
-
-1. Click **"Create New Wallet"**
-2. Choose **"Password Protection"**
-3. Enter a wallet name
-4. Create a strong password
-5. Confirm password
-6. **IMPORTANT**: Write down your seed phrase
-7. Verify your seed phrase
-8. Wallet created! 🎉
+You can also use fONE via:
+- **fONE Browser Extension (v2.2.0):** Available for Chromium browsers (Chrome, Brave, Edge, Opera, Vivaldi, Arc) at **[flipprx.one/extension](https://flipprx.one/extension)**.
+- **fONE Mobile (Android Beta):** Download the verified APK at **[flipprx.one/fone](https://flipprx.one/fone)** (Google Play & iOS App Store coming soon).
+- **Live Demo Mode:** Click **Try Live Demo** on the welcome screen to inspect the full dashboard, swap flows, and fApps safely before creating a wallet.
 
 ---
 
-## 📥 Importing an Existing Wallet
+## Step 2: Create or Import Your Wallet
 
-### Import via Seed Phrase
+### Option A: Create a New Wallet (24-Word Default + SnapTap Passkey)
 
-**12 or 24 Word Seed Phrase**
+1. Tap **Create New Wallet**.
+2. fONE generates a **24-word BIP-39 recovery phrase** locally on your device (with optional 25th-word passphrase), deterministically deriving addresses for all **7 supported blockchains**.
+3. **Write down your 24-word recovery phrase on paper** and store it offline. Never screenshot it or save it in cloud notes.
+4. Choose your unlock protection:
+   - **SnapTap Passkey (Recommended):** Bind your local vault to Face ID, Touch ID, Windows Hello, or a SnapTap NFC card.
+   - **Classic Password Vault:** Protect your local vault with a strong passphrase.
+5. Give your wallet a custom nickname right on the **Vault Created** screen (or rename it anytime later in Wallet Manager).
 
-1. Click **"Import Wallet"**
-2. Select **"Seed Phrase"**
-3. Enter your 12 or 24 words
-4. Choose authentication method (SnapTap or Password)
-5. Complete setup
-6. Wallet imported! ✅
+### Option B: Import an Existing Wallet
 
-### Import via Family Seed
+fONE automatically detects four import formats:
+- **BIP-39 Recovery Phrase:** 24-word or 12-word mnemonic (plus optional 25th-word passphrase).
+- **XRPL Family Seed:** Standard XRPL secret starting with `s...`.
+- **Encrypted Backup File (`.json`):** Restore a password-protected fONE migration backup package.
+- **Watch-Only Address:** Paste any public address (`r...`, `0x...`, Solana, `bc1...`, `D...`) to monitor live balances without loading private keys.
 
-**Classic XRPL Format (starts with 's')**
-
-1. Click **"Import Wallet"**
-2. Select **"Family Seed"**
-3. Enter your family seed (e.g., sXXXXXXXXXXXXXXXXXXXXXXXXXXX)
-4. Choose authentication method
-5. Complete setup
-6. Wallet imported! ✅
-
-### Import via Xaman Secret Numbers
-
-**8x6 Grid Format**
-
-1. Click **"Import Wallet"**
-2. Select **"Xaman Secret Numbers"**
-3. Enter your 8 rows of 6 numbers
-4. Choose authentication method
-5. Complete setup
-6. Wallet imported! ✅
-
-**Supported:**
-- ✅ ed25519 keys
-- ✅ secp256k1 keys
+*Tip: If your imported XRPL address has an on-chain Domain configured (such as a `.flipprx` name), fONE automatically pre-fills it as your wallet label.*
 
 ---
 
-## 🔐 Securing Your Wallet
+## Step 3: Fund Your Wallet
 
-### Critical: Backup Your Seed Phrase
+Tap **Receive** (or **Quick Receive** in the header) to view QR codes and copyable addresses for all 7 networks:
 
-**Your seed phrase is the ONLY way to recover your wallet!**
+- **XRPL:** Send at least **1 XRP** to activate a brand-new XRPL address (protocol Base Reserve). Each trustline, open order, or escrow reserves an additional **0.2 XRP** (reclaimable when closed).
+- **Ethereum / Base / Robinhood Chain:** All three EVM networks share your single derived `0x...` address â€” always double-check that the sender uses the matching network.
+- **Bitcoin:** Receive to your default **Taproot (`bc1p`)** address (Ordinals & Runes) or switch to your **Native SegWit (`bc1q`)** quantum-shielded savings address inside the Receive modal.
+- **Solana & Dogecoin:** Copy your `SOL` or `DOGE` address directly from the Quick Receive grid.
 
-✅ **DO:**
-- Write it down on paper
-- Store in multiple secure locations
-- Keep it offline
-- Never take photos of it
-- Verify you wrote it correctly
-
-❌ **DON'T:**
-- Share it with anyone
-- Store it digitally (cloud, email, etc.)
-- Take screenshots
-- Send it via messaging apps
-- Store it on your computer
-
-### Enable SnapTap (Recommended)
-
-If you created a password wallet, upgrade to SnapTap:
-
-1. Go to **Settings**
-2. Click **"Upgrade to SnapTap"**
-3. Follow authentication setup
-4. Enjoy enhanced security! 🔐
+Manage which networks appear in your header switcher anytime under **Settings â†’ Wallets & Networks**.
 
 ---
 
-## 💰 Funding Your Wallet
+## Step 4: Explore Simple Mode, Pro Mode & Quick Tips
 
-### Get Your Wallet Address
-
-1. Open your wallet
-2. Your address is displayed at the top
-3. Click the **Copy** icon to copy it
-
-### Receive XRP
-
-**From an Exchange:**
-1. Copy your FLIPPRX ONE wallet address
-2. Go to your exchange (Coinbase, Binance, etc.)
-3. Withdraw XRP to your address
-4. Wait for confirmation (usually 3-5 seconds)
-
-**From Another Wallet:**
-1. Copy your FLIPPRX ONE wallet address
-2. Send XRP from your other wallet
-3. Funds arrive in seconds!
-
-### Minimum Balance
-
-**XRPL Reserve Requirements:**
-- Base reserve: 1 XRP (locked)
-- Per trustline: 0.2 XRP (locked)
-- These reserves are still yours, just locked
-
-**Example:**
-- New wallet: Need minimum 1 XRP
-- With 1 trustline: Need minimum 1.2 XRP
-- With 5 trustlines: Need minimum 2 XRP
+- **Simple / Pro Mode:** Start in **Simple Mode** for streamlined sending, receiving, and swaps, or switch to **Pro Mode** for advanced DEX limit orders, AMM pools, and analytics.
+- **Quick Tips:** Tap any `?` **HelpTip** icon or **CoachTip** card across all 42 screens for instant plain-English explanations (toggleable in Settings).
+- **Explore fApps:** Open the **Apps** tab to launch **FLIPPRX Marketplace**, **Pulse & NFT Pulse**, **MIMO v4**, **Wallet Guard (Quantum Shield)**, **Account Lab**, **POMP**, **Point of Sale**, **Encrypted Notes**, and more.
 
 ---
 
-## 🪙 Adding FLIPPRX Tokens
-
-### Create FLIPPRX Trustline
-
-1. Go to **"Trustlines"** tab
-2. Find **FLIPPRX** in the list
-3. Click **"Create Trustline"**
-4. Confirm transaction (costs 0.2 XRP reserve)
-5. Trustline created! ✅
-
-Now you can receive FLIPPRX tokens!
-
-### Get FLIPPRX Tokens
-
-**Options:**
-- Buy on exchanges
-- Swap XRP for FLIPPRX
-- Receive from other users
-- Participate in community events
-
----
-
-## 📤 Sending Your First Transaction
-
-### Send XRP
-
-1. Click **"Send"** tab
-2. Select **XRP**
-3. Enter recipient address
-4. Enter amount
-5. Review transaction details
-6. Authenticate (SnapTap or Password)
-7. Confirm transaction
-8. Done! Transaction confirmed in 3-5 seconds ⚡
-
-### Send FLIPPRX
-
-1. Click **"Send"** tab
-2. Select **FLIPPRX**
-3. Enter recipient address
-4. Enter amount
-5. Review transaction details
-6. Authenticate (SnapTap or Password)
-7. Confirm transaction
-8. Done! ✅
-
-### Transaction Fees
-
-**FLIPPRX ONE Tiered Fees:**
-- 🎫 NFT Holders: 0.05 XRP
-- 👤 Non-Holders: 0.075 XRP
-- 🌟 1/1 NFT Holders: FREE
-
-Plus standard XRPL network fee (~0.00001 XRP)
-
----
-
-## 🎨 Viewing Your NFTs
-
-1. Go to **"NFT Gallery"** tab
-2. View all your XRPL NFTs
-3. See metadata and images
-4. Check your domains
-5. Manage your collection
-
----
-
-## 💱 Using Changelly Exchange
-
-### Buy Crypto with Fiat
-
-1. Go to **"Exchange"** tab
-2. Select **"Buy"**
-3. Choose your country
-4. Select fiat currency (USD, EUR, etc.)
-5. Select crypto to buy (XRP, etc.)
-6. Enter amount
-7. Enter your wallet address (auto-filled)
-8. Complete payment with provider
-9. Crypto arrives in your wallet! 💰
-
-### Sell Crypto for Fiat
-
-1. Go to **"Exchange"** tab
-2. Select **"Sell"**
-3. Choose your country
-4. Select crypto to sell
-5. Select fiat currency
-6. Enter amount
-7. Follow provider instructions
-8. Receive fiat payment! 💵
-
----
-
-## 🔄 LP Trading (NFT Required)
-
-**Exclusive Feature for Authorized NFT Holders**
-
-If you hold authorized FLIPPRX NFTs:
-
-1. Go to **"LP Trading"** tab
-2. Select a pool (FLIPPRX, ECP, JNT, MFLIP)
-3. Choose Deposit or Withdraw
-4. Enter amount
-5. Review pool share
-6. Confirm transaction
-7. Start earning fees! 📈
-
-[Learn more about LP Trading →](LP-Trading)
-
----
-
-## 💬 MIMO Messenger
-
-**Encrypted On-Chain Messaging**
-
-1. Go to **"MIMO"** tab
-2. Activate MIMO (one-time setup)
-3. Add contacts by address
-4. Send encrypted messages
-5. Messages stored on XRPL testnet
-
-[Learn more about MIMO →](MIMO)
-
----
-
-## 📦 Pack Marketplace
-
-**Buy and Reveal NFT Packs**
-
-1. Go to **"Packs"** tab
-2. Browse available NFT packs
-3. Select a pack to purchase
-4. Pay with FLIPPRX tokens
-5. Click **"Reveal"** to open your pack
-6. Receive random NFTs from the pack! 🎁
-
-**Pack Features:**
-- Multiple rarity tiers
-- Guaranteed minimum value
-- On-chain verification
-- Instant reveal
-- Tradeable unopened packs
-
-[Learn more about Packs →](Pack-Marketplace)
-
----
-
-## 🔗 DApp Connections
-
-**Connect to XRPL dApps with WalletConnect**
-
-1. Go to **"DApps"** tab
-2. Click **"Connect to DApp"**
-3. Scan QR code or paste WalletConnect URI
-4. Review connection request
-5. Approve connection
-6. Sign transactions securely from dApps
-
-**Supported:**
-- WalletConnect v2 protocol
-- Multiple simultaneous connections
-- Session management
-- Secure transaction signing
-
-[Learn more about DApp Integration →](DApp-Integration)
-
----
-
-## 💳 Payment Requests
-
-**Generate Payment QR Codes**
-
-1. Go to **"Receive"** tab
-2. Click **"Create Payment Request"**
-3. Enter amount and currency
-4. Add optional memo/note
-5. Generate QR code
-6. Share with payer
-7. Receive payment instantly! ⚡
-
-**Use Cases:**
-- Accept payments in person
-- Invoice customers
-- Request specific amounts
-- Include payment memos
-
----
-
-## ♻️ NFT Recycling
-
-**Burn NFTs for Rewards**
-
-1. Go to **"Recycle"** tab
-2. Select NFTs to recycle
-3. View potential rewards
-4. Confirm burn transaction
-5. Receive FLIPPRX tokens! 💰
-
-**Benefits:**
-- Convert unwanted NFTs to tokens
-- Clean up your collection
-- Support token economics
-- Instant rewards
-
----
-
-## 🌐 Multi-Chain Support
-
-### Activate Supra Wallet
-
-1. Go to **"Multi-Chain"** tab
-2. Select **"Supra"**
-3. Click **"Activate"**
-4. Authenticate with SnapTap
-5. Supra wallet created from your XRPL seed! ⚡
-
-### Activate Coreum Wallet
-
-1. Go to **"Multi-Chain"** tab
-2. Select **"Coreum"**
-3. Click **"Activate"**
-4. Authenticate with SnapTap
-5. Coreum wallet created! 🔷
-
-[Learn more about Multi-Chain →](Multi-Chain)
-
----
-
-## ❓ Troubleshooting
-
-### Can't See My Balance?
-
-- Click the refresh button
-- Check your internet connection
-- Verify you're on the correct network
-- Clear browser cache
-
-### Transaction Failed?
-
-**Common reasons:**
-- Insufficient balance (including reserves)
-- Invalid destination address
-- Missing trustline
-- Network congestion
-
-### Forgot Password?
-
-**With Seed Phrase:**
-1. Create new wallet
-2. Import using seed phrase
-3. Set new password
-
-**Without Seed Phrase:**
-- Unfortunately, funds cannot be recovered
-- This is the nature of self-custodial wallets
-
-### SnapTap Not Working?
-
-- Ensure browser supports WebAuth
-- Check NFC is enabled (if using NFC)
-- Try biometric authentication instead
-- Update your browser
-- Use password as fallback
-
----
-
-## 📚 Next Steps
-
-Now that you're set up:
-
-- ✅ [Explore All Features](Features)
-- ✅ [Learn About Security](Security)
-- ✅ [Try LP Trading](LP-Trading)
-- ✅ [Set Up Multi-Chain](Multi-Chain)
-- ✅ [Join the Community](https://t.me/flipprx)
-
----
-
-## 🆘 Need Help?
-
-- 📖 Check the [FAQ](FAQ)
-- 💬 Join [Telegram](https://t.me/flipprx)
-- 🐦 Follow on [Twitter](https://twitter.com/_flipprx_)
-- 📧 Email: admin@croak.work
-
----
-
-**Welcome to FLIPPRX ONE! Your keys, your crypto, your future.** 🚀
+## Need Help?
+
+- Check the **[FAQ](FAQ)** or **[Security Guide](Security)**
+- Join the community on Telegram: **[t.me/fonewallet](https://t.me/fonewallet)**
+- Follow updates on X: **[@_FLIPPRX_](https://x.com/_FLIPPRX_)**
+- Contact support: `admin@croak.work`

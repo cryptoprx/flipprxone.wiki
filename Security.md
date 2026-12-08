@@ -1,490 +1,82 @@
-# Security Guide
+﻿# Security & Post-Quantum Architecture
 
-FLIPPRX ONE is built with security as the top priority. This guide explains our security architecture and best practices.
-
----
-
-## 🔐 SnapTap WebAuth Security
-
-### What is SnapTap?
-
-**SnapTap** is a revolutionary dual-key authentication system that combines:
-
-1. **Device Key** - Generated and stored on your device
-2. **Authentication Key** - Created via NFC tap or biometric scan
-
-**Both keys are required** to decrypt your wallet, providing unparalleled security.
-
-### How It Works
-
-```
-Your Wallet = Device Key + Authentication Key
-```
-
-**Device Key:**
-- Generated using Web Crypto API
-- Stored in encrypted browser storage
-- Never transmitted
-- Unique per device
-
-**Authentication Key:**
-- Created via WebAuth API
-- Requires NFC tap or biometric scan
-- Ephemeral (temporary)
-- Cannot be stolen remotely
-
-### Security Benefits
-
-| Attack Type | Traditional Password | SnapTap |
-|-------------|---------------------|---------|
-| Phishing | ❌ Vulnerable | ✅ Protected |
-| Keylogging | ❌ Vulnerable | ✅ Protected |
-| Device Theft | ❌ Vulnerable | ✅ Protected |
-| Remote Attack | ❌ Vulnerable | ✅ Protected |
-| Brute Force | ⚠️ Possible | ✅ Impossible |
+**fONE Wallet (FLIPPRX ONE)** is engineered by **CROAKWORKS** with a self-custodial, defense-in-depth architecture designed to protect your assets against phishing, malware, front-running, device theft, and future quantum threats.
 
 ---
 
-## 🛡️ Encryption Standards
+## 1. 100% Non-Custodial Local Custody
 
-### AES-256-GCM
-
-**Military-Grade Encryption**
-
-- **Algorithm**: AES-256-GCM (Galois/Counter Mode)
-- **Key Length**: 256 bits
-- **Authentication**: Built-in authenticated encryption
-- **Standard**: NIST approved, industry standard
-
-**Features:**
-- Prevents tampering
-- Detects unauthorized modifications
-- Constant-time operations
-- Hardware-accelerated
-
-### HKDF Key Derivation
-
-**Secure Key Generation**
-
-- **Algorithm**: HKDF (HMAC-based Key Derivation Function)
-- **Iterations**: 100,000
-- **Salt**: Random 16-byte salt per wallet
-- **Output**: Cryptographically secure keys
-
-**Benefits:**
-- Prevents rainbow table attacks
-- Unique keys per wallet
-- Forward secrecy
-- Resistant to brute force
-
-### Web Crypto API
-
-**Browser-Native Security**
-
-All cryptographic operations use the Web Crypto API:
-- Hardware-accelerated
-- Secure random number generation
-- Constant-time operations
-- No external dependencies
+- **Your Keys Stay on Your Device:** Recovery phrases, passwords, and private signing keys are generated, encrypted, and used strictly on your local device. No server ever receives or stores your raw seed phrase or private keys.
+- **Authenticated Local Encryption:** Local vaults are encrypted using **AES-256-GCM** with strong key derivation and random IVs.
+- **Transient Memory & Auto-Lock:** Decrypted signing material exists only in transient client memory while unlocked and is immediately cleared when you lock the wallet, switch tabs/inactivity timeout triggers, or activate Emergency Freeze.
 
 ---
 
-## 🔑 Key Management
+## 2. SnapTap Passkeys & 24-Word BIP-39 Recovery
 
-### Private Key Storage
-
-**Your private keys are:**
-- ✅ Encrypted with AES-256-GCM
-- ✅ Stored only in browser storage
-- ✅ Never transmitted to any server
-- ✅ Protected by dual-key system
-
-**We cannot:**
-- ❌ Access your private keys
-- ❌ Decrypt your wallet
-- ❌ Recover your funds
-- ❌ See your seed phrase
-
-### Seed Phrase Security
-
-**Your seed phrase is the master key:**
-
-**Critical Rules:**
-1. ✅ Write it down on paper
-2. ✅ Store in multiple secure locations
-3. ✅ Keep it offline
-4. ❌ Never share with anyone
-5. ❌ Never store digitally
-6. ❌ Never take photos
-
-**Recovery:**
-- Your seed phrase can restore your entire wallet
-- Without it, funds cannot be recovered
-- Even we cannot help without your seed phrase
+- **Biometric & NFC Passkeys:** SnapTap uses the FIDO2/WebAuthn standard so your device's hardware authenticator (Face ID, Touch ID, Windows Hello, or SnapTap NFC card) authorizes unlocks and transactions with domain-bound phishing resistance.
+- **Independent Offline Recovery:** Every new wallet defaults to a **24-word BIP-39 recovery phrase** (256-bit entropy, with optional 25th-word passphrase), ensuring you can always recover your assets independently offline even if your device is lost or replaced.
 
 ---
 
-## 🌐 Multi-Chain Security
+## 3. Post-Quantum Readiness (Quantum Shield & MIMO v4)
 
-### Unified Seed Architecture
+fONE Wallet actively prepares your portfolio and communications for the post-quantum era using NIST-standardized cryptography:
 
-**One Seed, Multiple Chains**
-
-FLIPPRX ONE uses deterministic key derivation to create wallets across multiple blockchains from a single seed phrase:
-
-- **XRPL Wallet** - Native XRPL key generation
-- **Supra Wallet** - Derived via BIP39 mnemonic from XRPL seed
-- **Coreum Wallet** - Derived via BIP39 mnemonic from XRPL seed
-
-**Security Benefits:**
-- Single backup protects all chains
-- Deterministic derivation (same seed = same wallets)
-- No additional seed phrases to manage
-- Consistent security across all chains
-
-### Chain-Specific Encryption
-
-**Each chain wallet is encrypted separately:**
-- XRPL: AES-256-GCM with SnapTap dual-key
-- Supra: AES-256 with password/SnapTap
-- Coreum: AES-256 with password/SnapTap
-
-**Isolation:**
-- Compromising one chain doesn't expose others
-- Independent authentication per chain
-- Separate transaction signing
-
-### Cross-Chain Transaction Security
-
-**Each blockchain maintains its own security:**
-- XRPL: Ed25519/secp256k1 signatures
-- Supra: Ed25519 signatures
-- Coreum: Secp256k1 signatures
-
-**Verification:**
-- All transactions signed locally
-- No cross-chain key sharing
-- Independent network validation
+- **Quantum Shield (`fApps â†’ Wallet Guard â†’ Quantum Shield`):**
+  - Audits public-key exposure posture across all **7 supported blockchains** (XRPL, Ethereum, Solana, Base, Bitcoin, Dogecoin, Robinhood Chain).
+  - Provisions deterministic **NIST ML-DSA-65 (FIPS 204)** and **ML-KEM-768 (FIPS 203)** post-quantum keys (`PQ Keys Ready`).
+  - Guides **Bitcoin Native SegWit (`bc1q`)** quantum-shielded savings vault usage alongside Taproot (`bc1p`).
+- **MIMO v4 Hybrid Post-Quantum Messaging:**
+  - Upgrades on-chain encrypted messaging over XRPL memos to **ML-KEM-768 + ECDH** hybrid key exchange, protecting conversations against "harvest now, decrypt later" quantum attacks.
 
 ---
 
-## 🔒 Self-Custodial Architecture
+## 4. Offline Air-Gapped Cold Signer
 
-### Zero Backend
+For high-value holdings and cold storage, fONE includes a built-in **Offline Air-Gapped Cold Signer** at **[flipprx.one/cold-signer](https://flipprx.one/cold-signer)**:
 
-**100% Client-Side**
-
-```
-Your Device → XRPL Network
-     ↓
-  No Server
-  No Database
-  No Intermediary
-```
-
-**Benefits:**
-- No server to hack
-- No data to leak
-- No third-party risk
-- Complete privacy
-
-### Direct XRPL Connection
-
-**Peer-to-Peer**
-
-- Direct WebSocket to XRPL nodes
-- No intermediary servers
-- Transactions signed locally
-- Immediate blockchain submission
+- Keep your keys on a dedicated offline device that never connects to the internet.
+- Prepare transactions on your everyday device, scan QR codes to sign offline on your air-gapped device, and broadcast the signed transaction back via QR.
+- Supports **XRPL, Solana, Ethereum, and Base**.
 
 ---
 
-## 🌐 Network Security
+## 5. Transaction & Swap Safety Shields
 
-### HTTPS Only
-
-**Encrypted Connections**
-
-- TLS 1.3 protocol
-- Certificate pinning
-- No mixed content
-- Secure by default
-
-### Content Security Policy (CSP)
-
-**XSS Protection**
-
-Strict CSP headers prevent:
-- Cross-site scripting (XSS)
-- Code injection
-- Unauthorized connections
-- Data exfiltration
-
-**Allowed Connections:**
-- XRPL mainnet nodes
-- XRPL testnet nodes
-- Official XRPL explorers
-- Supra Network RPC endpoints
-- Coreum Network RPC endpoints
-- Verified API endpoints
-
-### Rate Limiting
-
-**DDoS Protection**
-
-- API routes: 30-60 requests/minute
-- Prevents abuse
-- Fair usage enforcement
-- Automatic throttling
+- **MEV Shield (XRPL Anti-Sandwich â€” ON by default):** Uses `0.05%` exact-spot tolerance, live pre-sign AMM reserve checks, all-or-nothing execution (`tfFillOrKill`), priority queue routing, and 1-click split swaps on high-impact trades so sandwich bots cannot extract value from your swaps.
+- **UTXO Digital Artifact Shielding:** Protects **Bitcoin Ordinals, Runes, Doginals, and DRC-20** inscriptions from accidentally being spent as transaction fees.
+- **Anti-Clipper & Anti-Poisoning Guards:** Highlights start and end characters when pasting addresses, blocks cross-chain address mismatches, and warns against vanity lookalike address poisoning before signing.
+- **Account Lab Permission Hygiene:** Inspect and revoke EVM ERC-20 token spending approvals, close empty Solana accounts & revoke SPL delegates, and configure XRPL inbound spam filters (`DisallowIncomingTrustline`, `DisallowIncomingCheck`, `DisallowIncomingNFTokenOffer`, `DepositAuth`, `RequireDest`).
 
 ---
 
-## 🎯 Best Practices
+## 6. Guardian Multi-Sig Recovery & Wallet Guard
 
-### For Maximum Security
-
-#### 1. Use SnapTap WebAuth
-
-**Enable dual-key authentication:**
-- Setup biometric authentication
-- Or use NFC tag
-- Provides maximum protection
-- Phishing resistant
-
-#### 2. Secure Your Seed Phrase
-
-**Backup properly:**
-- Write on paper (not digital)
-- Store in safe/vault
-- Keep multiple copies
-- Test recovery process
-
-#### 3. Verify Addresses
-
-**Before sending:**
-- Double-check recipient address
-- Verify amount
-- Confirm transaction details
-- Transactions are irreversible
-
-#### 4. Keep Software Updated
-
-**Stay current:**
-- Update your browser
-- Keep OS updated
-- Enable automatic updates
-- Use latest wallet version
-
-#### 5. Use Strong Device Security
-
-**Protect your device:**
-- Enable device encryption
-- Use strong device password
-- Enable biometric lock
-- Keep device secure
-
-### What to Avoid
-
-#### ❌ Never Share Your Seed
-
-- No one legitimate will ask for it
-- Not support staff
-- Not developers
-- Not anyone
-
-#### ❌ Don't Use Public Computers
-
-- Avoid public WiFi for transactions
-- Don't use shared computers
-- Use your personal device
-- Use trusted networks
-
-#### ❌ Beware of Phishing
-
-**Red flags:**
-- Emails asking for seed phrase
-- Fake wallet websites
-- Suspicious links
-- Too-good-to-be-true offers
-
-**Always verify:**
-- URL is correct: flipprx.one
-- HTTPS connection
-- Official social media links
-
-#### ❌ Don't Install Unknown Extensions
-
-- Browser extensions can access data
-- Only install from official sources
-- Review permissions carefully
-- Keep extensions minimal
+- **Guardian Recovery (`fApps â†’ Account Recovery`):** Assign trusted XRPL addresses (such as a secondary hardware wallet, family member, or trusted co-signer) to form an on-chain multi-signature recovery threshold.
+- **Wallet Guard (`fApps â†’ Wallet Guard`):** Provides real-time XRPL & Solana activity monitoring, unrecognized device alerts, opt-in email notifications, **Quantum Shield**, and 1-tap **Emergency Freeze**.
 
 ---
 
-## 🚨 Security Checklist
+## 7. Security Audits Trust Center
 
-### Initial Setup
+CROAKWORKS conducts continuous multi-wave internal security engineering audits and publishes verification dossiers openly in the **[Trust Center](https://flipprx.one/audits)**:
 
-- [ ] Created wallet with SnapTap
-- [ ] Wrote down seed phrase on paper
-- [ ] Stored backup in secure location
-- [ ] Verified backup by restoration test
-- [ ] Enabled device security
+- **CW-AUD-2026-14 (v2.5.1):** 3-wave full-codebase audit â€” **0 remaining findings**
+- **CW-AUD-2026-13 (v2.5.0):** 5-wave post-quantum & multi-chain audit â€” **0 remaining findings**
+- **CW-AUD-2026-12 (v2.4.0):** 6-wave full-codebase modern security audit â€” **0 remaining findings**
 
-### Regular Maintenance
-
-- [ ] Browser is up to date
-- [ ] Device OS is updated
-- [ ] Reviewed transaction history
-- [ ] No suspicious activity detected
-- [ ] Seed phrase still secure
-
-### Before Each Transaction
-
-- [ ] Verified recipient address
-- [ ] Double-checked amount
-- [ ] Confirmed network fees
-- [ ] Reviewed transaction details
-- [ ] Authenticated with SnapTap
+*(All published reports at `/audits` are internal CROAKWORKS engineering audits; an independent third-party security firm audit is planned.)*
 
 ---
 
-## 🔍 Security Audits
+## Security Summary
 
-### Current Status
-
-- ✅ Internal security review completed
-- ✅ Peer code review
-- ✅ Penetration testing
-- ✅ Production deployment security hardening
-- ✅ Multi-chain integration security review
-- 🔄 Third-party audit (planned)
-
-### Continuous Monitoring
-
-- Automated security scanning
-- Dependency vulnerability checks
-- Code quality analysis
-- Regular security updates
-
----
-
-## 🐛 Reporting Security Issues
-
-### Responsible Disclosure
-
-Found a security vulnerability? We appreciate responsible disclosure.
-
-**Contact:** security@flipprx.one
-
-**Please Include:**
-- Detailed description
-- Steps to reproduce
-- Potential impact
-- Suggested fix (if any)
-
-**We Promise:**
-- Acknowledgment within 24 hours
-- Regular updates on progress
-- Credit for responsible disclosure
-- No legal action for good-faith research
-
----
-
-## 📊 Security Comparison
-
-### FLIPPRX ONE vs Traditional Wallets
-
-| Feature | Traditional | FLIPPRX ONE |
-|---------|------------|-------------|
-| Authentication | Password only | Dual-key + Biometric |
-| Encryption | Varies | AES-256-GCM |
-| Key Storage | Server/Device | Device only |
-| Phishing Protection | ❌ | ✅ |
-| Self-Custodial | Sometimes | Always |
-| Open Source | Varies | ✅ |
-| No Data Collection | Varies | ✅ |
-
----
-
-## 🎓 Security Education
-
-### Understanding Threats
-
-**Common Attack Vectors:**
-
-1. **Phishing**
-   - Fake websites
-   - Malicious emails
-   - Social engineering
-   - **Protection:** SnapTap WebAuth
-
-2. **Malware**
-   - Keyloggers
-   - Screen capture
-   - Clipboard hijacking
-   - **Protection:** Device security + SnapTap
-
-3. **Social Engineering**
-   - Impersonation
-   - Fake support
-   - Urgency tactics
-   - **Protection:** Never share seed phrase
-
-4. **Physical Theft**
-   - Device stolen
-   - Shoulder surfing
-   - Lost hardware
-   - **Protection:** Device encryption + SnapTap
-
-### Staying Safe
-
-**General Tips:**
-- Trust but verify
-- If it seems too good to be true, it is
-- Take your time with transactions
-- When in doubt, ask the community
-- Keep learning about security
-
----
-
-## 📚 Additional Resources
-
-### Learn More
-
-- [XRPL Security Best Practices](https://xrpl.org/security)
-- [Web Crypto API Documentation](https://developer.mozilla.org/en-US/docs/Web/API/Web_Crypto_API)
-- [WebAuthn Guide](https://webauthn.guide/)
-
-### Community Resources
-
-- [FLIPPRX Telegram](https://t.me/flipprx)
-- [Security Discussions](https://github.com/cryptoprx/flipprxone/discussions)
-
----
-
-## ⚠️ Disclaimer
-
-**Your Responsibility:**
-
-You are responsible for:
-- Keeping your seed phrase secure
-- Protecting your device
-- Verifying transaction details
-- Maintaining backups
-- Following security best practices
-
-**We Cannot:**
-- Recover lost seed phrases
-- Reverse transactions
-- Access your wallet
-- Restore lost funds
-- Override blockchain rules
-
-**Use FLIPPRX ONE at your own risk.**
-
----
-
-**Security is a shared responsibility. We provide the tools, you protect your assets.** 🔐
-
-**Questions? Contact security@flipprx.one**
+| Threat Vector | Traditional Wallet | fONE Wallet |
+| :--- | :---: | :---: |
+| Clipboard Hijacking Malware | Manual verification only | Visual start/end paste confirmation & mismatch guard |
+| Vanity Address Poisoning | Easy to miss | Automated lookalike detection alerts |
+| Phishing Websites | Vulnerable to seed entry | Domain-bound WebAuthn Passkeys + Offline Cold Signer |
+| XRPL Sandwich / MEV Bots | Vulnerable to loose slippage | MEV Shield (`0.05%` exact-spot + Fill-or-Kill) ON by default |
+| Ordinal / Rune Accidental Burn | Risk of fee spend | Automatic UTXO artifact shielding |
+| Future Quantum Decryption | Classical crypto only | Quantum Shield (ML-DSA-65 / ML-KEM-768) + MIMO v4 Hybrid PQ |

@@ -1,158 +1,53 @@
-# Welcome to FLIPPRX ONE Wiki
+﻿# Welcome to fONE Wallet (FLIPPRX ONE) Wiki
 
-![FLIPPRX ONE](https://raw.githubusercontent.com/cryptoprx/flipprxone/main/images/flipprx.png)
+![fONE Wallet Banner](https://raw.githubusercontent.com/cryptoprx/flipprxone/main/images/banner.png)
 
-**FLIPPRX ONE** is a next-generation, self-custodial wallet for the XRP Ledger with multi-chain support, featuring revolutionary SnapTap WebAuth security.
-
----
-
-## 🚀 Quick Links
-
-- **[Getting Started](Getting-Started)** - Set up your wallet in minutes
-- **[Features Overview](Features)** - Explore all capabilities
-- **[Security Guide](Security)** - Understanding SnapTap WebAuth
-- **[Multi-Chain Support](Multi-Chain)** - XRPL, Supra, and Coreum
-- **[LP Trading](LP-Trading)** - NFT-authorized liquidity pools
-- **[FAQ](FAQ)** - Common questions answered
+**fONE Wallet (FLIPPRX ONE)** is a non-custodial, post-quantum ready, **7-chain** Web3 wallet and DeFi ecosystem built by **[CROAKWORKS](https://croak.work)**. Manage **XRPL, Ethereum, Solana, Base, Bitcoin, Dogecoin, and Robinhood Chain** from one unified interface â€” protected by **SnapTap Passkeys**, **Quantum Shield**, and **Offline Cold Signer** support.
 
 ---
 
-## 📖 What is FLIPPRX ONE?
+## Quick Links
 
-FLIPPRX ONE is an advanced wallet that combines:
-
-- 🔐 **SnapTap WebAuth** - Dual-key NFC/biometric security
-- 🌐 **Multi-Chain** - XRPL, Supra, Coreum support
-- 💱 **Changelly Exchange** - Buy/sell crypto with fiat
-- 💎 **Tiered Fees** - Reduced fees for NFT holders
-- 🔄 **LP Trading** - Exclusive DeFi features
-- 💬 **MIMO Messenger** - Encrypted on-chain messaging
-- 🎨 **NFT Gallery** - Complete NFT management
-- 📦 **Pack Marketplace** - Buy and reveal NFT packs
-- 🔗 **DApp Connector** - WalletConnect integration
-- 💳 **Payment Requests** - Generate payment QR codes
-- 🏪 **Domain Depot** - On-chain domain registration
-- ♻️ **NFT Recycling** - Burn NFTs for rewards
+- **[Getting Started](Getting-Started)** â€” Launch in seconds, try Live Demo Mode, set up SnapTap Passkeys or a 24-word vault, and fund your wallet.
+- **[Security & Post-Quantum Architecture](Security)** â€” How self-custody, SnapTap Passkeys, Quantum Shield (ML-DSA-65 / ML-KEM-768), MIMO v4, MEV Shield, Cold Signer, and Guardian Recovery protect your assets.
+- **[Frequently Asked Questions (FAQ)](FAQ)** â€” Answers on 7-chain support, 0% send fees, EVM NFT reveals, Browser Extension, Mobile app, and troubleshooting.
 
 ---
 
-## 🎯 Key Features
+## What is the fONE Ecosystem?
 
-### Security First
-- Dual-key encryption with AES-256-GCM
-- NFC/biometric authentication
-- 100% client-side, zero backend
-- Self-custodial architecture
+fONE Wallet brings multi-chain portfolio management, DEX/AMM trading, NFTs, encrypted messaging, and **25+ native fApps** together under one roof:
 
-### Multi-Chain Ready
-- **XRPL** - Full XRP Ledger support
-- **Supra** - Supra Network integration
-- **Coreum** - Coreum blockchain support
-
-### Premium Features
-- **Tiered Transaction Fees**
-  - NFT Holders: 0.05 XRP
-  - Non-Holders: 0.075 XRP
-  - 1/1 NFT Holders: FREE (28 exclusive NFTs)
-  
-- **LP Trading** (NFT Authorized)
-  - XRP/FLIPPRX Pool
-  - ECP/FLIPPRX Pool
-  - JNT/FLIPPRX Pool
-  - MFLIP/FLIPPRX Pool
-
-- **Pack Marketplace**
-  - Buy NFT packs with FLIPPRX tokens
-  - Reveal packs to get random NFTs
-  - Admin tools for pack creation
-  - On-chain pack verification
-
-- **DApp Integration**
-  - WalletConnect v2 support
-  - Connect to XRPL dApps
-  - Secure transaction signing
-  - Session management
+- **7 Native Blockchains** â€” XRPL, Ethereum, Solana, Base, Bitcoin (`bc1p` Taproot + `bc1q` Native SegWit savings), Dogecoin, and Robinhood Chain derived from one 24-word master seed.
+- **0% Platform Fee on Standard Sends** â€” Plain sends and receives across all 7 networks pay only standard blockchain network/gas fees.
+- **SnapTap Passkeys & Quantum Shield** â€” Biometric WebAuthn/NFC security paired with NIST ML-DSA-65 & ML-KEM-768 post-quantum readiness.
+- **MEV Shield & Pro Trading** â€” Anti-sandwich XRPL DEX/AMM swaps, Jupiter (Solana), ParaSwap (Ethereum & Base), SimpleSwap cross-chain swaps, fiat Buy/Sell, and permanent `XRP/FLIPPRX` LP burns.
+- **FLIPPRX Marketplace & Multi-Chain NFTs** â€” 3D FLIP Deck, Holo Showcase, Split-Screen Pro Terminal, Floor Sweep Dock, Deal Radar, live on-chain EVM reveal refresh, and PermaTell POMP badges.
+- **MIMO v4 Hybrid Post-Quantum Messenger** â€” Serverless, wallet-to-wallet encrypted chat over XRPL memos with free Burner Testnet, permanent Mainnet rooms, and inline NFT negotiation.
+- **Cross-Platform Access** â€” Web App ([flipprx.one](https://flipprx.one)), Chromium Browser Extension v2.2.0 ([flipprx.one/extension](https://flipprx.one/extension)), Android Mobile App ([flipprx.one/fone](https://flipprx.one/fone)), and Offline Air-Gapped Cold Signer ([flipprx.one/cold-signer](https://flipprx.one/cold-signer)).
 
 ---
 
-## 🌟 Getting Started
+## Official Links
 
-### New Users
-1. Visit [one.flipprx.xyz](https://one.flipprx.xyz)
-2. Create a new wallet with SnapTap
-3. Backup your seed phrase securely
-4. Start using FLIPPRX ONE!
-
-### Existing Wallet Users
-Import your wallet using:
-- 12/24 word seed phrases
-- Family seeds (s...)
-- Xaman secret numbers
-
----
-
-## 📚 Documentation Sections
-
-### For Users
-- **[Getting Started Guide](Getting-Started)** - First-time setup
-- **[How to Use SnapTap](Security#snaptap-setup)** - Security setup
-- **[Sending Transactions](Transactions)** - Send XRP and tokens
-- **[NFT Management](NFT-Gallery)** - Manage your NFTs
-- **[Using Changelly](Exchange)** - Buy/sell crypto
-- **[Pack Marketplace Guide](Pack-Marketplace)** - Buy and reveal NFT packs
-- **[DApp Connections](DApp-Integration)** - Connect to dApps
-- **[Payment Requests](Payment-Requests)** - Create payment QR codes
-
-### For Developers
-- **[Technical Architecture](Architecture)** - System design
-- **[API Integration](API)** - Integration guide
-- **[Security Model](Security#technical-details)** - Encryption details
-
-### Advanced Features
-- **[LP Trading Guide](LP-Trading)** - Liquidity pool trading
-- **[Multi-Chain Setup](Multi-Chain)** - Activate Supra/Coreum
-- **[MIMO Messenger](MIMO)** - Encrypted messaging
-- **[Domain Depot](Domains)** - On-chain domains
-- **[NFT Recycling](NFT-Recycling)** - Burn NFTs for rewards
-- **[Wallet Signature Verification](Wallet-Signatures)** - Prove wallet ownership
+- **fONE Web App:** [flipprx.one](https://flipprx.one)
+- **About fONE:** [flipprx.one/about](https://flipprx.one/about)
+- **Security & Audits Trust Center:** [flipprx.one/audits](https://flipprx.one/audits)
+- **Browser Extension (Chromium):** [flipprx.one/extension](https://flipprx.one/extension)
+- **Android Mobile App:** [flipprx.one/fone](https://flipprx.one/fone) Â· [Mobile Documentation](https://github.com/cryptoprx/fone-mobile)
+- **Ecosystem Portal:** [flipprx.xyz](https://flipprx.xyz)
+- **Built by CROAKWORKS:** [croak.work](https://croak.work)
+- **X (FLIPPRX / fONE):** [@_FLIPPRX_](https://x.com/_FLIPPRX_) Â· **X (CROAKWORKS):** [@croakworks](https://x.com/croakworks)
+- **Telegram Community:** [t.me/fonewallet](https://t.me/fonewallet)
+- **Support Email:** `admin@croak.work`
 
 ---
 
-## 🔗 Important Links
+## Security Notice
 
-- 🌐 **Live Wallet**: [flipprx.one](https://flipprx.one)
-- 📱 **GitHub Repository**: [cryptoprx/flipprxone](https://github.com/cryptoprx/flipprxone)
-- 🐦 **Twitter**: [@_flipprx_](https://twitter.com/_flipprx_)
-- 💬 **Telegram**: [t.me/flipprx](https://t.me/flipprx)
-- 📧 **Support**: admin@croak.work
+**fONE Wallet is 100% self-custodial:**
+- Your raw recovery phrase and private signing keys never leave your device.
+- No member of CROAKWORKS or FLIPPRX will ever ask for your recovery phrase, family seed, or backup password.
+- Always write down your **24-word recovery phrase** offline and consider configuring **Guardian Multi-Sig Recovery** for added resilience.
 
----
-
-## ⚠️ Security Notice
-
-**FLIPPRX ONE is self-custodial:**
-- You control your private keys
-- Always backup your seed phrase
-- Never share your seed with anyone
-- We cannot recover lost seeds
-- Enable SnapTap for maximum security
-
----
-
-## 🤝 Community
-
-Join our growing community:
-- Share feedback and suggestions
-- Report bugs or issues
-- Contribute to development
-- Help other users
-
-**Built with ❤️ for the XRPL & FLIPPRX Community**
-
----
-
-## 📄 License
-
-FLIPPRX ONE is open source under the MIT License.
-
-© 2025 FLIPPRX ONE. CROAKWORKS. All rights reserved.
+**Built by [CROAKWORKS](https://croak.work)**
